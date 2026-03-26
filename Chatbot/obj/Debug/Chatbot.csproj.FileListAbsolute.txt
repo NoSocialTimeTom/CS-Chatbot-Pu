@@ -1,0 +1,4 @@
+\\bgu-file\student-desktops$\23SewardRy\Desktop\Chatbot\Chatbot\obj\Debug\Chatbot.csproj.AssemblyReference.cache
+\\bgu-file\student-desktops$\23SewardRy\Desktop\Chatbot\Chatbot\obj\Debug\Chatbot.Properties.Resources.resources
+\\bgu-file\student-desktops$\23SewardRy\Desktop\Chatbot\Chatbot\obj\Debug\Chatbot.csproj.GenerateResource.cache
+\\bgu-file\student-desktops$\23SewardRy\Desktop\Chatbot\Chatbot\obj\Debug\Chatbot.csproj.CoreCompileInputs.cache

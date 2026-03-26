@@ -1,0 +1,29 @@
+﻿using System;
+using System.IO;
+using System.Windows.Forms;
+
+namespace Chatbot
+{
+    public partial class Form1 : Form
+    {
+        private ChatDictionary _chatDict;
+        private readonly string _dictionaryPath;
+
+        public Form1()
+        {
+            InitializeComponent();
+
+            _dictionaryPath = Path.Combine(Application.StartupPath, "chatdict.json");
+            _chatDict = ChatDictionary.LoadFromFile(_dictionaryPath);
+        }
+
+        private string GetBotResponse(string userInput)
+        {
+            var response = _chatDict.GetResponse(userInput);
+            return response ?? "I don't understand. Can you rephrase?";
+        }
+
+        // Example: call _chatDict.AddOrUpdate("what's your name", "I'm Chatbot.");
+        // Example: _chatDict.SaveToFile(_dictionaryPath);
+    }
+}

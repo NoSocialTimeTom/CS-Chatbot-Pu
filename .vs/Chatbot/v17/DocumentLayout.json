@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D6100B-C3F8-46F1-A80E-D1E739C0F577}|Chatbot\\Chatbot.csproj|\\\\bgu-file\\student-desktops$\\23sewardry\\desktop\\chatbot\\chatbot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D6100B-C3F8-46F1-A80E-D1E739C0F577}|Chatbot\\Chatbot.csproj|\\\\bgu-file\\student-desktops$\\23sewardry\\desktop\\chatbot\\chatbot\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D6100B-C3F8-46F1-A80E-D1E739C0F577}|Chatbot\\Chatbot.csproj|\\\\bgu-file\\student-desktops$\\23sewardry\\desktop\\chatbot\\chatbot\\chatdictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1D6100B-C3F8-46F1-A80E-D1E739C0F577}|Chatbot\\Chatbot.csproj|\\\\bgu-file\\student-desktops$\\23sewardry\\desktop\\chatbot\\chatbot\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\Form1.cs",
+              "RelativeDocumentMoniker": "Chatbot\\Form1.cs",
+              "ToolTip": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\Form1.cs",
+              "RelativeToolTip": "Chatbot\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:07:08.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatDictionary.cs",
+              "DocumentMoniker": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\ChatDictionary.cs",
+              "RelativeDocumentMoniker": "Chatbot\\ChatDictionary.cs",
+              "ToolTip": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\ChatDictionary.cs",
+              "RelativeToolTip": "Chatbot\\ChatDictionary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:28:25.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Chatbot\\Form1.Designer.cs",
+              "ToolTip": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\Form1.Designer.cs",
+              "RelativeToolTip": "Chatbot\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:06:59.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\Form1.cs",
+              "RelativeDocumentMoniker": "Chatbot\\Form1.cs",
+              "ToolTip": "\\\\bgu-file\\student-desktops$\\23SewardRy\\Desktop\\Chatbot\\Chatbot\\Form1.cs [Design]",
+              "RelativeToolTip": "Chatbot\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T12:04:53.495Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
